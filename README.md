@@ -16,7 +16,7 @@ Practical money guides for Americans — and free help appealing denied insuranc
 
 ## Free resources in our repos
 
-- [unclaimed-money-guides](https://github.com/SystemCracker/unclaimed-money-guides) — the official unclaimed-property search link for every US state
-- [insurance-appeal-letters](https://github.com/SystemCracker/insurance-appeal-letters) — free sample appeal letters for denied claims
+- [unclaimed-money-guides](https://github.com/SystemCrackerGuides/unclaimed-money-guides) — the official unclaimed-property search link for every US state
+- [insurance-appeal-letters](https://github.com/SystemCrackerGuides/insurance-appeal-letters) — free sample appeal letters for denied claims
 
 Contact: systemcracker@sufyanstore.online
